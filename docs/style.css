@@ -8,6 +8,7 @@ nav b{color:var(--gold);margin-right:8px}main{max-width:980px;margin:auto;paddin
 h1{color:var(--gold);margin:.2em 0}h2{color:var(--gold);border-bottom:1px solid var(--line);padding-bottom:4px;margin-top:1.6em}
 .dim{color:var(--dim)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.shots{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}.shots figure{margin:0;flex:0 0 auto;width:210px}.shots img{width:210px;border-radius:8px;border:1px solid var(--line);display:block}.shots figcaption{font-size:.85em;color:var(--dim);margin-top:4px}
 .card h3{margin:0 0 4px;font-size:1.05em}table{width:100%;border-collapse:collapse;background:var(--card);border-radius:8px;overflow:hidden}
 th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.93em}th{color:var(--gold);background:#181b23}
 .tag{display:inline-block;font-size:.75em;border:1px solid var(--line);border-radius:10px;padding:0 7px;margin-right:4px;color:var(--dim)}
