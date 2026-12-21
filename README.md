@@ -4,6 +4,8 @@ A turn-based tactics roguelite for Android, in the spirit of Final Fantasy Tacti
 
 This is an early test build.
 
+Game reference (jobs, skills, combat guide, monsters): https://biggerhat.github.io/mercenary-tactics-releases/
+
 ## Download
 
 Get the latest APK from the [Releases page](../../releases/latest).
