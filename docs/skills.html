@@ -15,4 +15,4 @@ const q=document.getElementById('sq'),f={slot:document.getElementById('ss'),kind
 function run(){let n=0;const t=q.value.toLowerCase();for(const r of document.querySelectorAll('#st tr[data-s]')){const ok=r.dataset.s.includes(t)&&Object.keys(f).every(k=>!f[k].value||r.dataset[k]===f[k].value);r.style.display=ok?'':'none';if(ok)n++}document.getElementById('sn').textContent=n+' shown'}
 q.oninput=run;for(const k in f)f[k].onchange=run;run();
 </script></main>
-<footer>Generated from the game's own data (build v276). Not affiliated with any other game.</footer></body></html>
+<footer>Generated from the game's own data (build v277). Not affiliated with any other game.</footer></body></html>
