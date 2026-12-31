@@ -46,13 +46,22 @@ td:not(:first-child)::before{flex:0 0 30%}
 .btn:hover{text-decoration:none;filter:brightness(1.1)}
 input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:16px;margin:8px 0}
 .find{position:sticky;top:46px;background:var(--bg);padding:2px 0;z-index:4}
-.vals{display:grid;grid-template-columns:max-content 1fr;gap:1px 12px;font-size:.8em;margin:6px 0;background:#10121a;border:1px solid var(--line);border-radius:6px;padding:6px 8px}
-.vals dt{color:var(--gold)}.vals dd{margin:0;word-break:break-word}
+.vals{display:grid;grid-template-columns:minmax(0,1fr);gap:0;font-size:.82em;margin:6px 0;background:#10121a;border:1px solid var(--line);border-radius:6px;padding:4px 10px;min-width:0;max-width:100%}
+.vals dt{color:var(--gold);font-size:.85em;text-transform:uppercase;letter-spacing:.03em;margin-top:8px}.vals dt:first-child{margin-top:2px}
+.vals dd{margin:1px 0 0;min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.vals code{white-space:pre-wrap;display:inline-block;max-width:100%}
+details.rv{min-width:0;max-width:100%;flex:1 1 auto}td>*{min-width:0}
 details.rv summary{cursor:pointer;color:var(--acc);font-size:.8em;margin-top:4px}
 code{background:#10121a;border:1px solid var(--line);border-radius:4px;padding:0 4px;font-size:.92em;word-break:break-word}
 td.num,.mono{font-variant-numeric:tabular-nums}
 .sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 footer{padding:0 14px 40px;color:var(--dim);font-size:.85em;max-width:980px;margin:auto}
+@media (max-width:719px){
+ td:has(details.rv){display:block}
+ td:has(details.rv)::before{display:block;margin-bottom:2px;padding-top:0}
+ td:not(:first-child):has(details.rv)::before{flex:none}
+ details.rv{display:block;width:100%}
+}
 @media (min-width:720px){
  body{font-size:16px}nav{flex-wrap:wrap;overflow:visible;padding:0 16px;max-width:980px;margin:auto}nav a{padding:12px 10px}
  main{padding:24px 16px 60px}h1{font-size:2em}
@@ -69,4 +78,6 @@ footer{padding:0 14px 40px;color:var(--dim);font-size:.85em;max-width:980px;marg
  td:not(:first-child),td:not(:first-child)>*{text-align:left}
  th{color:var(--gold);background:#181b23}
  .find{top:48px}
+ .vals{grid-template-columns:max-content minmax(0,1fr);gap:1px 12px;padding:6px 8px}
+ .vals dt{margin-top:0;font-size:1em;text-transform:none;letter-spacing:0}.vals dt:first-child{margin-top:0}.vals dd{margin:0}
 }
