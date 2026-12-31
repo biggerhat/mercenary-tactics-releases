@@ -46,6 +46,11 @@ td:not(:first-child)::before{flex:0 0 30%}
 .btn:hover{text-decoration:none;filter:brightness(1.1)}
 input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:16px;margin:8px 0}
 .find{position:sticky;top:46px;background:var(--bg);padding:2px 0;z-index:4}
+.vals{display:grid;grid-template-columns:max-content 1fr;gap:1px 12px;font-size:.8em;margin:6px 0;background:#10121a;border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+.vals dt{color:var(--gold)}.vals dd{margin:0;word-break:break-word}
+details.rv summary{cursor:pointer;color:var(--acc);font-size:.8em;margin-top:4px}
+code{background:#10121a;border:1px solid var(--line);border-radius:4px;padding:0 4px;font-size:.92em;word-break:break-word}
+td.num,.mono{font-variant-numeric:tabular-nums}
 .sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 footer{padding:0 14px 40px;color:var(--dim);font-size:.85em;max-width:980px;margin:auto}
 @media (min-width:720px){
